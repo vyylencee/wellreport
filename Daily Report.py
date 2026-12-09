@@ -17,7 +17,7 @@ try :
     listWell = tabelWell["Well"].unique().tolist()
 
     hariIni = date.today()
-    h_1 = hariIni - timedelta(days=28)
+    h_1 = hariIni - timedelta(days=100)
     tanggal = st.date_input("Tanggal Hari Ini", value=h_1, key="tanggal", disabled=True)
 
     listWell = tabelWell[tabelWell["Date"].dt.date == h_1]["Well"].unique().tolist()

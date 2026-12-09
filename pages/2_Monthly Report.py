@@ -2,12 +2,12 @@ import streamlit as st
 from transform import filtered_month
 
 st.set_page_config(
-    page_title="Well Performance PEP Bunyu",
+    page_title="Well Performance",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-st.title("Monthly Well Performance Pertamina EP Bunyu Field")
+st.title("Monthly Well Performance")
 st.divider()
 
 

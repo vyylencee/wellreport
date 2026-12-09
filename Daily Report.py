@@ -4,12 +4,12 @@ from transform import transform_data
 from datetime import date, timedelta
 
 st.set_page_config(
-    page_title="Well Performance PEP Bunyu",
+    page_title="Well Performance",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-st.title("Daily Well Performance Pertamina EP Bunyu Field")
+st.title("Daily Well Performance Perusahaan XYZ")
 st.divider()
 
 tabelWell = transform_data()
